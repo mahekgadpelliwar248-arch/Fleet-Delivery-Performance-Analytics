@@ -149,3 +149,5 @@ The resulting dashboard provides insights into delivery performance, route effic
 
 
 Project: Fleet & Delivery Performance Analytics
+![Fleet & Delivery Performance Architecture](Architecture_Diagram.png)
+
