@@ -38,7 +38,8 @@ The project uses four synthetic logistics datasets covering January to June 2026
 | Deliveries | Delivery transactions and performance |
 
 ## 🏗️ Project Architecture
-![Fleet & Delivery Architecture](documentation/Architecture_Diagram.png)
+![Uploading Fleet & Delivery Analytics Architecture.png…]()
+
 
 ### 1. Bronze Layer
 - Ingested raw CSV datasets.
